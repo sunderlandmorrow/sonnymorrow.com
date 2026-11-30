@@ -388,12 +388,6 @@ export const projects = [
     coverPos: '50% 55%',
     hero: 'airstream-as-found-exterior.jpeg',
     heroPos: '50% 58%',
-    meta: [
-      ['Trailer', '1960 Airstream Safari'],
-      ['Scope', 'Full interior restoration'],
-      ['Shelter', 'Custom timber pavilion'],
-      ['Status', 'In progress'],
-    ],
     intro: [
       'This 1960 Airstream Safari had spent years sitting. The shell was straight and the original layout was all still there — but the curtains had rotted to rags, the carpet was shot, and decades of grime covered everything inside.',
       { todo: 'Where the Airstream came from and what you want it to become.' },
@@ -412,7 +406,7 @@ export const projects = [
       {
         title: 'As found',
         blocks: [
-          'The trailer as it arrived, parked on the pad that would later sit under the pavilion.',
+          'The trailer as it arrived, parked on the concrete pad that would later sit under the pavilion.',
           ['airstream-as-found-exterior.jpeg'],
           'Inside, the original 1960 layout was intact: a galley with a double sink and stove up front, a built-in dresser and wardrobe in the middle, and a bathroom across the rear.',
           ['airstream-as-found-interior-forward.jpeg', 'airstream-as-found-interior-rear.jpeg'],
@@ -468,13 +462,6 @@ export const projects = [
       {
         title: 'Systems',
         blocks: [{ todo: 'Electrical, plumbing and gas — what you rewired, replaced or rebuilt.' }],
-      },
-      {
-        title: 'Then & now',
-        blocks: [
-          ['airstream-as-found-interior-rear.jpeg', 'airstream-interior-white-oak-floor.jpeg'],
-          { link: 'airstream-pavilion', text: 'See the pavilion I built to shelter it' },
-        ],
       },
     ],
     outcome: '',
