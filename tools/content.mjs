@@ -312,7 +312,7 @@ export const projects = [
     title: 'Rocket Stove',
     kicker: 'Thermal Mass heater',
     summary:
-      'The adobe dome needed a heating system for the winter, so I studied rocket stove design and engineered and built one that follows the natural contours of the dome. Guests can now enjoy a cozy, wood heated space, warmed by the radiant bench on which they sit.',
+      'The adobe dome needed a heating system for the winter, so I studied rocket stove design and built one that follows the natural contours of the dome. Guests can now enjoy a cozy, wood heated space, warmed by the radiant bench on which they sit.',
     cover: '4.12.jpeg',
     coverPos: '15% 50%',
     hero: '4.12.jpeg',
