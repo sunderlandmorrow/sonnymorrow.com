@@ -347,3 +347,6 @@ em { font-style: italic; color: var(--accent); }
 @media (min-width: 1500px) {
   body.home { zoom: 1.2; }
 }
+
+/* Small home-page tiles: on phones show just the project name. */
+@media (max-width: 700px) { .tile:not(.pair) .tag-sub { display: none; } }

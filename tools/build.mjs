@@ -148,6 +148,9 @@ const SECTIONS = {
 };
 const inSection = (key) => projects.filter((p) => sectionOf(p) === key);
 
+// Tile label "Name · detail": the detail is hidden on phones, where the tiles are small.
+const tileTag = (l) => { const [name, ...rest] = String(l).split(' · '); return esc(name) + (rest.length ? `<span class="tag-sub"> · ${esc(rest.join(' · '))}</span>` : ''); };
+
 // ---------- Home ----------
 function home() {
   const prefix = '';
@@ -193,7 +196,7 @@ ${header(prefix)}
       ? `<a class="tile t${i + 1} pair" href="${prefix}projects/${t.project}/">${t.pair
           .map((h) => `<span class="half${h.image.endsWith('.png') ? ' dwg' : ''}">${img(h.image, prefix, { alt: h.label, eager: true, pos: h.pos, sizes: '(min-width: 900px) 25vw, 50vw' })}<span class="hero-tag">${esc(h.label)}</span></span>`)
           .join('')}</a>`
-      : `<a class="tile t${i + 1}" href="${prefix}projects/${t.project}/">${img(t.image, prefix, { alt: t.label, eager: true, pos: t.pos, sizes: '(min-width: 900px) 15vw, 33vw' })}<span class="hero-tag">${esc(t.label)}</span></a>`)
+      : `<a class="tile t${i + 1}" href="${prefix}projects/${t.project}/">${img(t.image, prefix, { alt: t.label, eager: true, pos: t.pos, sizes: '(min-width: 900px) 15vw, 33vw' })}<span class="hero-tag">${tileTag(t.label)}</span></a>`)
     .join('\n    ')}
   </div>
 </section>

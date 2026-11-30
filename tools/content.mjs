@@ -22,13 +22,13 @@ export const site = {
     {
       project: 'airstream-pavilion',
       pair: [
-        { image: 'pavilion-dwg-overview-crop.png', label: 'SolidWorks drawing' },
-        { image: 'pavilion-angle.jpeg', label: 'Built — timber pavilion', pos: '50% 62%' },
+        { image: 'pavilion-dwg-overview-crop.png', label: 'Airstream Pavilion · design' },
+        { image: 'pavilion-angle.jpeg', label: 'Airstream Pavilion · as built', pos: '50% 62%' },
       ],
     },
-    { image: 'dome-before-after-split.jpeg', project: 'earthbag-dome', label: 'Adobe Tea House: before & after', pos: '50% 50%' },
-    { image: 'airstream-interior-white-oak-floor.jpeg', project: 'airstream-safari-1960', label: '1960 Airstream', pos: '50% 60%' },
-    { image: '2.35.jpeg', project: 'mercedes-300d', label: '1984 Mercedes 300D', pos: '50% 55%' },
+    { image: 'dome-finished-exterior.jpeg', project: 'earthbag-dome', label: 'Adobe Tea House · design & build', pos: '30% 50%' },
+    { image: 'airstream-interior-white-oak-floor.jpeg', project: 'airstream-safari-1960', label: '1960 Airstream · redesign & build', pos: '50% 60%' },
+    { image: '2.35.jpeg', project: 'mercedes-300d', label: 'Mercedes 300D · engine rebuild', pos: '50% 55%' },
   ],
   heroImage: 'pic01.jpeg',
 };
@@ -571,7 +571,7 @@ export const projects = [
       {
         title: 'As found',
         blocks: [
-          'These are the listing photos from when we bought the property. The main house adjacent to the cottage is a different project that is underway. As you can see, the cottage on the left is in a disheveled state here.',
+          'These are the listing photos from when we bought the property. The main house adjacent to the cottage is a different project that is underway. As you can see, the cottage on the left is in quite the disheveled state here.',
           ['cottage-before-1.jpeg'],
           ['cottage-before-2.jpeg', 'cottage-before-3.jpeg'],
           'Inside, the living space was very makeshift. The realtor did a good job of making it look presentable but make no mistake it was really in poor shape.',
