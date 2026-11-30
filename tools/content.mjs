@@ -28,7 +28,7 @@ export const site = {
     },
     { image: 'dome-finished-exterior.jpeg', project: 'earthbag-dome', label: 'Adobe Tea House · design & build', pos: '30% 50%' },
     { image: 'airstream-interior-white-oak-floor.jpeg', project: 'airstream-safari-1960', label: '1960 Airstream · redesign & build', pos: '50% 60%' },
-    { image: '2.35.jpeg', project: 'mercedes-300d', label: 'Mercedes 300D · engine rebuild', pos: '50% 55%' },
+    { image: '2.35.jpeg', project: 'mercedes-300d', label: 'Mercedes 300D · mechanical restoration', pos: '50% 55%' },
   ],
   heroImage: 'pic01.jpeg',
 };
