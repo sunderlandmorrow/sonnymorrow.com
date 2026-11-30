@@ -505,6 +505,13 @@ export const projects = [
         ],
       },
       {
+        title: 'Lumber',
+        blocks: [
+          'All of the timber is Douglas fir, grown and milled on Banner Mountain in Nevada City. Picking up a load in the Toyota:',
+          ['pavilion-lumber-pickup.jpeg'],
+        ],
+      },
+      {
         title: 'Post layout & anchors',
         blocks: [
           'Six posts sit on a 144″ × 180″ grid (12 × 15 ft on center). Each one stands on a steel knife-plate anchor: a 3⁄16″ slot is kerfed 4¾″ up into the base of the post, the plate slides in, and three ½″ bolts pass through. Twelve ⅝″ holes, 5″ deep, were drilled into the slab for the anchors.',
@@ -526,7 +533,9 @@ export const projects = [
         blocks: [
           'Each beam line is two 2×12s, 13 feet long, screwed together with fifteen GRK ½″ structural screws staggered every 12″. Two beam sections run end to end to span the full 26 feet. 4×6 knee braces, cut at 45°, tie the posts to the beams and stiffen the frame against racking; black steel brackets fasten each end.',
           ['pavilion-dwg-double-beam.png'],
-          { todo: 'Photos of the beams going up.' },
+          'The posts, beams and knee braces standing on the slab, with the Airstream already parked underneath:',
+          ['pavilion-frame-1.jpeg', 'pavilion-frame-2.jpeg'],
+          ['pavilion-frame-3.jpeg', 'pavilion-knee-brace.jpeg'],
         ],
       },
       {
@@ -535,6 +544,7 @@ export const projects = [
           'Fourteen 2×12 rafters, each 235½″ long, sit on the beams with birdsmouth notches cut to the roof pitch. They’re spaced 24″ on center, with 2×12 fascia boards along the ends.',
           'Raising them was a team job: one person up the ladder guiding each rafter onto the beams while two more pushed it up from below, with a ratchet strap to help hold it in place.',
           ['pavilion-raising-rafter-1.jpeg', 'pavilion-raising-rafter-2.jpeg'],
+          ['pavilion-rafters-1.jpeg', 'pavilion-rafters-2.jpeg'],
           ['pavilion-dwg-rafter-layout.png', 'pavilion-dwg-rafter.png'],
           'The roof deck is ½″ sheathing laid in staggered rows and fastened with 8d ring-shank nails — 6″ apart along every panel edge and 12″ in the field. The underside is left exposed.',
           ['pavilion-dwg-sheathing-layout.png'],
@@ -546,6 +556,7 @@ export const projects = [
         blocks: [
           'The finished pavilion, with the Airstream backed in underneath.',
           ['pavilion-front.jpeg', 'pavilion-angle.jpeg'],
+          ['pavilion-finished-front.jpeg', 'pavilion-finished-side.jpeg', 'pavilion-finished-with-me.jpeg'],
           { link: 'airstream-safari-1960', text: 'See the Airstream restoration' },
         ],
       },
@@ -684,7 +695,9 @@ export const projects = [
   {
     slug: 'gridfinity-tool-drawer',
     title: 'Gridfinity Tool Drawer',
-    kicker: 'tool organization',
+    kicker: 'Tool organization',
+    cover: 'gridfinity-drawer-open.jpeg',
+    hero: 'gridfinity-drawer-open.jpeg',
     summary:
       'Having to move between my various projects inspired me to design and build a mobile tool organization system housed in a five-foot-long drawer in my 1988 Toyota pickup. I modeled every tool holder in SolidWorks, refining each design down to the smallest detail. Rather than settling for holders that simply worked, I focused on getting every fit, dimension, and detail just right. Each holder was then 3D printed on a Bambu Lab P1S.',
     meta: [
@@ -698,7 +711,7 @@ export const projects = [
     chapters: [
       { title: 'CAD Mockup', blocks: [{ todo: 'SolidWorks screenshots of the bins and the drawer layout.' }] },
       { title: 'Printing & fitting', blocks: [{ todo: 'How the bins were made (printer, material) and fitted to each tool.' }] },
-      { title: 'Finished', blocks: [{ todo: 'Photos of the filled drawers.' }] },
+      { title: 'Finished', blocks: [['gridfinity-drawer-open.jpeg']] },
     ],
     outcome: '',
   },
