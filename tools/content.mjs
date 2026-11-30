@@ -448,18 +448,26 @@ export const projects = [
         blocks: [
           'Then a new hardwood floor went down. I painted the subfloor white, then laid the strips one row at a time down the length of the trailer with a pneumatic flooring nailer, working out from the center toward the curved walls.',
           ['airstream-floor-install-1.jpeg', 'airstream-floor-install-2.jpeg'],
+          { todo: 'Flooring species, how it was fit to the curves, and the finish.' },
           'Finished, the floor runs the full length of the trailer and is scribed to the curve at each end. The wheel-well covers were painted to match the walls.',
           ['airstream-interior-white-oak-floor.jpeg'],
-          { todo: 'Flooring species, how it was fit to the curves, and the finish.' },
+          'Before building anything, I mapped out where each cabinet will go with painter\'s tape on the new floor and walls.',
+          ['airstream-cabinet-layout-tape.jpeg'],
+        ],
+      },
+      {
+        title: 'Build-out',
+        blocks: [
+          'I drew up all eight new cabinets in cabinet design software before cutting anything: base cabinets, tall cabinets and drawer banks, built from 3/4 in. plywood with paint-grade maple slab doors and solid maple drawer boxes. Each sheet has the elevation, a 3D view and the full cut list.',
+          ['airstream-cabinet-plan-1.jpeg', 'airstream-cabinet-plan-2.jpeg', 'airstream-cabinet-plan-3.jpeg', 'airstream-cabinet-plan-4.jpeg'],
+          ['airstream-cabinet-plan-5.jpeg', 'airstream-cabinet-plan-6.jpeg', 'airstream-cabinet-plan-7.jpeg', 'airstream-cabinet-plan-8.jpeg'],
+          { file: 'airstream-cabinet-plans.pdf', text: 'Download the cabinet plans (PDF)' },
+          { todo: 'Cabinetry, kitchen, bed and finishes as they go in.' },
         ],
       },
       {
         title: 'Systems',
         blocks: [{ todo: 'Electrical, plumbing and gas — what you rewired, replaced or rebuilt.' }],
-      },
-      {
-        title: 'Build-out',
-        blocks: [{ todo: 'Cabinetry, kitchen, bed and finishes as they go in.' }],
       },
       {
         title: 'Then & now',

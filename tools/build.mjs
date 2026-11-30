@@ -128,6 +128,7 @@ function block(b, prefix) {
   if (b.stack) return gallery(b.stack, prefix, true);
   if (b.todo) return `<div class="todo"><strong>To add</strong>${esc(b.todo)}</div>`;
   if (b.note) return `<p class="note">${esc(b.note)}</p>`;
+  if (b.file) return `<p><a class="inline-link" href="${prefix}files/${esc(b.file)}" target="_blank" rel="noopener">${esc(b.text)} ↗</a></p>`;
   if (b.link) return `<p><a class="inline-link" href="${prefix}projects/${b.link}/">${esc(b.text)} →</a></p>`;
   return '';
 }
