@@ -462,9 +462,9 @@ export const projects = [
       {
         title: 'Systems',
         blocks: [
-          'I designed the electrical system and drew the full wiring diagram before running any wire. Shore power or a generator comes in through a 30 A inlet to a Victron MultiPlus inverter/charger, which feeds a small Eaton load center for the trailer circuits. On the 12 V side, two 200 Ah LiTime lithium batteries sit on Blue Sea busbars with Class T and MRBF fusing, a battery switch and a SmartShunt for monitoring. The battery cabinet is sized for four batteries, and the system has room for a solar charge controller.',
-          ['airstream-wiring-diagram.png'],
-          { file: 'airstream-wiring-diagram.pdf', text: 'Download the wiring diagram (PDF)' },
+          'I designed the electrical system and drew the full wiring diagram before running any wire. Shore power or a generator comes in through a 30 A inlet to a Victron MultiPlus inverter/charger, which feeds a small Eaton load center for the trailer circuits. On the 12 V side, two 200 Ah LiTime lithium batteries (400 Ah, 5.12 kWh) feed a pair of Blue Sea busbars through MRBF fuses, a battery switch and a SmartShunt for monitoring, with a Class T fuse on the inverter. A solar charge controller is planned as a later addition.',
+          ['airstream-wiring-diagram-b.png'],
+          { file: 'airstream-wiring-diagram-b.pdf', text: 'Download the wiring diagram (PDF)' },
           { todo: 'Plumbing and gas — what you replaced or rebuilt.' },
         ],
       },
