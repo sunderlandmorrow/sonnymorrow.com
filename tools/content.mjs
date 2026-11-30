@@ -146,7 +146,7 @@ export const projects = [
     title: 'Mercedes 300D',
     kicker: 'Mechanical restoration',
     summary:
-      'A tired 1984 Mercedes-Benz 300D with 230,000 miles, purchased from its original owner. I pulled the engine and transmission, completely refurbished both, and brought the car back to life.',
+      'A tired 1984 Mercedes-Benz 300D with 230,000 miles, purchased from its original owner. I pulled the engine and transmission, refurbished both, then reinstalled them and got the car back on the road.',
     cover: '2.1.jpeg',
     hero: '2.1.jpeg',
     meta: [],
