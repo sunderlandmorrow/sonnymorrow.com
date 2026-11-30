@@ -762,7 +762,7 @@ export const projects = [
     title: 'Shigley Hauler 2.0',
     kicker: 'Engineering competition · 1st place',
     summary:
-      'A motor-driven gear transmission for EME 150B, the mechanical design course at UC Davis. I modeled the full assembly in SolidWorks and built the hauler, designing every part to be easy to print, assemble and adjust. In the class\'s Shigley Hauler competition it pulled a weighted load up a ramp at steeper and steeper angles, and our team took first place.',
+      'A motor-driven gear transmission for EME 150B, the mechanical design course at UC Davis. I designed the transmission, modeled the full assembly in SolidWorks, and built it. In the class competition, teams raced to haul heavier and heavier loads up steeper and steeper ramps against the clock. Our team took first place.',
     cover: 'shigley-hauler-finished.jpeg',
     hero: 'shigley-hauler-cad.jpeg',
     meta: [
