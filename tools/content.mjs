@@ -462,10 +462,21 @@ export const projects = [
       {
         title: 'Systems',
         blocks: [
-          'I designed the electrical system and drew the full wiring diagram before running any wire. Shore power or a generator comes in through a 30 A inlet to a Victron MultiPlus inverter/charger, which feeds a small Eaton load center for the trailer circuits. On the 12 V side, two 200 Ah LiTime lithium batteries (400 Ah, 5.12 kWh) feed a pair of Blue Sea busbars through MRBF fuses, a battery switch and a SmartShunt for monitoring, with a Class T fuse on the inverter. Solar charges the bank through a Victron MPPT charge controller.',
+          'I designed the electrical system and drew the full wiring diagram before running any wire. Shore power or a generator comes in through a 30 A inlet to a Victron MultiPlus inverter/charger, which feeds a small Eaton load center for the trailer circuits. On the 12 V side, three 200 Ah LiTime lithium batteries (600 Ah, 7.68 kWh) feed a pair of Blue Sea busbars through MRBF fuses, a battery switch and a SmartShunt for monitoring, with a Class T fuse on the inverter. Solar charges the bank through a Victron MPPT charge controller.',
           ['airstream-wiring-diagram-d.png'],
           { file: 'airstream-wiring-diagram-d.pdf', text: 'Download the wiring diagram (PDF)' },
           { todo: 'Plumbing and gas — what you replaced or rebuilt.' },
+        ],
+      },
+      {
+        title: 'Utility cabinet',
+        blocks: [
+          'The water heater and the power system live outside the trailer, in a utility cabinet I designed in SolidWorks. It’s built from 23/32″ ACX plywood, stands about 4 ft tall on a 26 × 31½ in. footprint, and is split into three levels: the hot water heater at the bottom, the 600 Ah battery bank in the middle, and on top the solar charging system, the AC and DC systems, the main panel and the 12 V DC fuse block.',
+          ['airstream-utility-cabinet-dwg-assembly.png'],
+          'From the model I made a 14-sheet drawing set: the assembly with its parts list, plus a dimensioned drawing for each of the 13 plywood parts, held to ±1/32″. The top-level front panel has cutouts sized to the equipment behind it.',
+          ['airstream-utility-cabinet-dwg-front.png'],
+          { file: 'airstream-utility-cabinet-drawings.pdf', text: 'Download the utility cabinet drawings (PDF)' },
+          { todo: 'Photos of the cabinet being built and installed, with the equipment inside.' },
         ],
       },
     ],
